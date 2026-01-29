@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ácido Cítrico - Revisión Académica Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Paleta Sobria y Académica */
+            --primary-olive: #4F6F52;
+            --secondary-sage: #86A789;
+            --bg-cream: #FBFADA;
+            --bg-white: #FFFFFF;
+            --text-main: #2D2D2D;
+            --text-muted: #555555;
+            --accent-soft: #D2E3C8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-main);
+            line-height: 1.7;
+            /* Fondo decorativo sutil de limones */
+            background-image: linear-gradient(rgba(251, 250, 218, 0.95), rgba(251, 250, 218, 0.95)), 
+                              url('https://www.transparenttextures.com/patterns/natural-paper.png');
+        }
+
+        /* Limones decorativos con baja opacidad */
+        body::before {
+            content: "";
+            position: fixed;
+            top: -50px; right: -50px;
+            width: 350px; height: 350px;
+            background: url('https://cdn-icons-png.flaticon.com/512/3137/3137031.png') no-repeat;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: -1;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-olive), var(--secondary-sage));
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--accent-soft);
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary-olive);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--text-main); }
+
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+
+        section {
+            background: var(--bg-white);
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+            border-left: 6px solid var(--secondary-sage);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 { font-family: 'Lora', serif; color: var(--primary-olive); margin-bottom: 20px; }
+
+        /* ESTILOS INTERACTIVOS PARA ESQUEMAS */
+        .interactive-container {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .interactive-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+        }
+
+        .hotspot {
+            position: absolute;
+            background: rgba(134, 167, 137, 0.5);
+            border: 2px solid var(--primary-olive);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hotspot:hover {
+            transform: scale(1.3);
+            background: rgba(79, 111, 82, 0.8);
+        }
+
+        /* MODAL / VENTANA EMERGENTE */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 2000;
+        }
+
+        .modal-content {
+            display: none;
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            z-index: 2001;
+            border-top: 10px solid var(--primary-olive);
+        }
+
+        .modal-content h3 { color: var(--primary-olive); margin-bottom: 15px; }
+        .close-btn { 
+            background: var(--primary-olive); color: white; border: none; 
+            padding: 8px 15px; cursor: pointer; margin-top: 20px; border-radius: 4px;
+        }
+
+        footer { text-align: center; padding: 40px; color: var(--text-muted); font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ácido Cítrico: Perspectiva Académica</h1>
+    <p>Estudio detallado sobre estructura, propiedades y obtención</p>
+</header>
+
+<nav>
+    <a href="#introduccion">Introducción</a>
+    <a href="#propiedades">Propiedades</a>
+    <a href="#obtencion">Obtención</a>
+    <a href="#aplicaciones">Aplicaciones</a>
+</nav>
+
+<div class="container">
+    <section id="introduccion">
+        <h2>1. Introducción</h2>
+        <p>El ácido cítrico (ácido 2-hidroxi-1,2,3-propanotricarboxílico) es un ácido orgánico tricarboxílico presente en la mayoría de las frutas, sobre todo en cítricos como el limón y la naranja...</p>
+    </section>
+
+    <section id="propiedades">
+        <h2>2. Propiedades Químicas</h2>
+        <p>Es un sólido translúcido o blanco, con un sabor ácido fuerte pero agradable. Es altamente soluble en agua y biodegradable...</p>
+    </section>
+
+    <section id="obtencion">
+        <h2>3. Procesos de Obtención</h2>
+        <p>A continuación, se presentan los esquemas de los procesos históricos y modernos. <strong>Haz clic en los puntos marcados para ver el detalle técnico:</strong></p>
+
+        <div class="interactive-container">
+            <img src="esquema_proceso_1.png" alt="Proceso de Fermentación"> 
+            <div class="hotspot" style="top: 25%; left: 45%; width: 30px; height: 30px;" 
+                 onclick="openInfo('Tanque de Inoculación', 'Aquí se prepara el cultivo de Aspergillus niger en condiciones de esterilidad.')"></div>
+            
+            <div class="hotspot" style="top: 60%; left: 20%; width: 30px; height: 30px;" 
+                 onclick="openInfo('Control de pH', 'Se mantiene un pH bajo (aprox. 2.2) para favorecer la producción de ácido y evitar contaminaciones.')"></div>
+        </div>
+
+        </section>
+
+    <section id="aplicaciones">
+        <h2>4. Aplicaciones</h2>
+        <p>Utilizado primordialmente en la industria alimentaria como conservante y saborizante, así como en la industria farmacéutica y biotecnológica...</p>
+    </section>
+</div>
+
+<div id="overlay" class="modal-overlay" onclick="closeInfo()"></div>
+<div id="modal" class="modal-content">
+    <h3 id="modal-title"></h3>
+    <p id="modal-text"></p>
+    <button class="close-btn" onclick="closeInfo()">Cerrar información</button>
+</div>
+
+<footer>
+    &copy; 2023 - Documento de Referencia Académica sobre el Ácido Cítrico.
+</footer>
+
+<script>
+    // Función para manejar la interactividad de los esquemas
+    function openInfo(title, text) {
+        document.getElementById('modal-title').innerText = title;
+        document.getElementById('modal-text').innerText = text;
+        document.getElementById('overlay').style.display = 'block';
+        document.getElementById('modal').style.display = 'block';
+    }
+
+    function closeInfo() {
+        document.getElementById('overlay').style.display = 'none';
+        document.getElementById('modal').style.display = 'none';
+    }
+
+    // Navegación fluida (Smooth Scroll)
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            document.querySelector(targetId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
